@@ -43,7 +43,7 @@ ist eine **Windows-Desktopanwendung (WPF/.NET)** zur komfortablen Verwaltung von
 - ❌ Filtering deaktivieren
 - 👀 Live-Anzeige des aktuellen Zustands in der UI
 
-### ⏱️ Timer-Modus (Variante B)
+### ⏱️ Timer-Modus
 - 📴 Schutz **temporär deaktivieren** für X Minuten
 - ⏳ nutzt AdGuard Home `duration` (ms) beim Ausschalten (falls unterstützt)
 - 🧮 zusätzlicher **lokaler Countdown** in der App
