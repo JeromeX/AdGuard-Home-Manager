@@ -1,77 +1,36 @@
-PROPRIETÄRE SOFTWARE-LIZENZVEREINBARUNG
-(AdGuard Home Manager — Repository: adguard-home-manager)
+AdGuard-Home-Manager
+Proprietary Freeware License – Private Use Only
 
-Gültig ab: 2026-01-26
+Copyright (c) 2026 Malte Speck (JeromeX).
+All rights reserved.
 
-Lizenzgeber: Malte Speck
-Lizenznehmer: Jede natürliche oder juristische Person, die eine Kopie der Software erhält.
+1. Private Use
+Permission is granted to install and use the software
+free of charge for personal, non-commercial purposes only.
 
-1. Definitionen
-"Software" bezeichnet die ausführbaren Dateien, Quell- und Binärdateien, Dokumentation, Installationspakete, Updates, Patches und sonstige Komponenten, die vom Lizenzgeber bereitgestellt werden, einschließlich aller Kopien und Teile davon.
-"Vertrauliche Informationen" sind alle nicht-öffentlichen Informationen, die im Zusammenhang mit der Software oder dieser Vereinbarung offengelegt werden.
+2. Commercial Use
+Commercial, professional, business and organizational
+use is prohibited without prior written permission.
 
-2. Lizenzgewährung
-Der Lizenzgeber gewährt dem Lizenznehmer ein nicht-exklusives, nicht übertragbares, widerrufliches und zeitlich begrenztes Recht, die Software ausschließlich gemäß den Bedingungen dieser Vereinbarung zu nutzen. Alle sonstigen Rechte verbleiben beim Lizenzgeber.
+3. Closed Source
+The proprietary software is closed-source.
+No right to access the proprietary source code is granted.
+The software is not licensed as open-source software.
 
-3. Nutzungsumfang
-Die Lizenz berechtigt den Lizenznehmer zur Nutzung der Software ausschließlich für private, nicht-gewerbliche Zwecke, sofern nicht anders schriftlich vereinbart. Jede Nutzung durch Unternehmen, gewerbliche Organisationen, Behörden oder sonstige juristische Personen ist nur mit ausdrücklicher, schriftlicher Zustimmung des Lizenzgebers gestattet.
+4. Restrictions
+Modification, redistribution, resale, sublicensing and
+reverse engineering of proprietary components are prohibited
+except where expressly permitted by applicable law.
 
-4. Keine Firmennutzung ohne Zusage
-Ohne eine schriftliche, ausdrückliche Zustimmung des Lizenzgebers ist die Nutzung, Verbreitung oder der Einsatz der Software durch Firmen, Organisationen, Behörden oder andere gewerbliche Einheiten untersagt. Die Zustimmung kann Bedingungen, Gebühren oder zusätzliche Vereinbarungen (z. B. kommerzielle Lizenz, SLA) enthalten. Die bloße Verfügbarkeit der Software in einem öffentlichen Repository begründet keine Erlaubnis zur gewerblichen Nutzung.
+5. Third-Party Components
+Third-party components remain subject to their respective
+licenses. Previously validly granted rights remain unaffected.
 
-5. Beschränkungen
-Der Lizenznehmer darf die Software nicht:
-- verkaufen, vermieten, verleasen, unterlizenzieren oder anderweitig verbreiten;
-- dekompilieren, disassemblieren, zurückentwickeln oder versuchen, den Quellcode zu rekonstruieren, außer soweit zwingendes Recht dies ausdrücklich erlaubt;
-- verändern oder abgeleitete Werke erstellen, außer mit ausdrücklicher schriftlicher Zustimmung des Lizenzgebers;
-- Sicherheitsmechanismen entfernen oder umgehen;
-- die Software nutzen, um rechtswidrige Handlungen zu begehen oder Dritten Schaden zuzufügen.
+6. Warranty and Liability
+The software is provided AS IS, without warranty,
+to the extent permitted by applicable law.
+Mandatory statutory rights remain unaffected.
 
-6. Eigentum
-Alle Rechte, Titel und Interessen an der Software, einschließlich aller Urheberrechte, Marken, Geschäftsgeheimnisse und sonstiger geistiger Eigentumsrechte, verbleiben beim Lizenzgeber (Malte Speck). Diese Vereinbarung überträgt keine Eigentumsrechte an der Software.
-
-7. Gebühren und Zahlung
-Sofern nicht anders schriftlich vereinbart, ist die Nutzung der Software gebührenpflichtig. Zahlungen sind gemäß den im Angebot, in der Rechnung oder in einer separaten Vereinbarung genannten Bedingungen zu leisten. Bei Zahlungsverzug kann der Lizenzgeber die Nutzung sperren oder die Lizenz kündigen.
-
-8. Support, Updates und Wartung
-Support, Wartung und Updates werden nur dann bereitgestellt, wenn dies ausdrücklich vereinbart wurde. Der Lizenzgeber ist nicht verpflichtet, Fehler zu beheben oder neue Versionen bereitzustellen, sofern nicht schriftlich vereinbart.
-
-9. Vertraulichkeit
-Beide Parteien verpflichten sich, vertrauliche Informationen der jeweils anderen Partei vertraulich zu behandeln und nicht ohne schriftliche Zustimmung offenzulegen, außer soweit gesetzlich erforderlich. Diese Verpflichtung bleibt auch nach Beendigung dieser Vereinbarung bestehen.
-
-10. Laufzeit und Kündigung
-Diese Vereinbarung tritt am oben genannten Gültigkeitsdatum in Kraft und gilt bis zur Kündigung. Der Lizenzgeber kann die Lizenz fristlos kündigen, wenn der Lizenznehmer gegen wesentliche Bestimmungen dieser Vereinbarung verstößt und den Verstoß nicht innerhalb von 14 Tagen nach schriftlicher Aufforderung behebt. Bei Kündigung sind alle Kopien der Software unverzüglich zu löschen oder an den Lizenzgeber zurückzugeben.
-
-11. Gewährleistungsausschluss
-Die Software wird "wie besehen" bereitgestellt. Soweit gesetzlich zulässig, lehnt der Lizenzgeber alle ausdrücklichen oder stillschweigenden Gewährleistungen ab, einschließlich, aber nicht beschränkt auf die Gewährleistung der Marktgängigkeit, Eignung für einen bestimmten Zweck und Nichtverletzung von Rechten Dritter.
-
-12. Haftungsbeschränkung
-Der Lizenzgeber haftet nicht für indirekte Schäden, Folgeschäden, entgangenen Gewinn, Datenverlust oder sonstige wirtschaftliche Schäden, selbst wenn der Lizenzgeber auf die Möglichkeit solcher Schäden hingewiesen wurde. Die Gesamthaftung des Lizenzgebers aus oder im Zusammenhang mit dieser Vereinbarung ist auf den Betrag begrenzt, den der Lizenznehmer in den letzten zwölf Monaten vor dem schädigenden Ereignis an Lizenzgebühren gezahlt hat, maximal jedoch auf EUR 50.000, sofern zwingendes Recht nichts anderes vorschreibt.
-
-13. Freistellung
-Der Lizenznehmer stellt den Lizenzgeber von allen Ansprüchen, Schäden, Kosten und Aufwendungen frei, die aus der Nutzung der Software durch den Lizenznehmer entstehen, soweit diese Nutzung gegen diese Vereinbarung oder geltendes Recht verstößt.
-
-14. Datenschutz
-Sofern die Software personenbezogene Daten verarbeitet, sind die Parteien verpflichtet, die jeweils anwendbaren Datenschutzgesetze einzuhalten. Konkrete Datenverarbeitungsregelungen sind in einer separaten Vereinbarung zu regeln, falls erforderlich.
-
-15. Salvatorische Klausel
-Sollte eine Bestimmung dieser Vereinbarung unwirksam oder undurchsetzbar sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt. Die Parteien verpflichten sich, die unwirksame Bestimmung durch eine wirksame zu ersetzen, die dem wirtschaftlichen Zweck der unwirksamen Bestimmung am nächsten kommt.
-
-16. Änderungen
-Änderungen und Ergänzungen dieser Vereinbarung bedürfen der Schriftform. Dies gilt auch für die Aufhebung des Schriftformerfordernisses.
-
-17. Übertragung
-Der Lizenznehmer darf Rechte oder Pflichten aus dieser Vereinbarung nicht ohne vorherige schriftliche Zustimmung des Lizenzgebers übertragen. Der Lizenzgeber kann diese Vereinbarung an ein verbundenes Unternehmen oder im Rahmen eines Verkaufs seiner Geschäftsanteile übertragen.
-
-18. Anwendbares Recht und Gerichtsstand
-Diese Vereinbarung unterliegt dem Recht der Bundesrepublik Deutschland. Ausschließlicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang mit dieser Vereinbarung ist [GERICHTSSTANDORT], soweit gesetzlich zulässig.
-
-19. Kontakt
-Lizenzgeber Kontakt:
-Malte Speck
-https://lastlogin.de
-
-Lizenznehmer Kontakt:
-Jede natürliche oder juristische Person, die eine Kopie der Software erhält.
-
----
+7. Contact
+https://github.com/JeromeX
+https://meerheimatliebe.de
